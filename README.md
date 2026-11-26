@@ -21,7 +21,7 @@ I built it as a beginner project to learn about password security, entropy and t
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/password-tool.git
+git clone https://github.com/ahmedmimou/Password-Tool.git
 cd password-tool
 ```
 
