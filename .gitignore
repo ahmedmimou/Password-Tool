@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Tests
+.pytest_cache/
+
+# Editors
+.vscode/
+.idea/
